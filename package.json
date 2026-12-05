@@ -1,0 +1,8 @@
+{
+  "name": "clar-md-pairing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLAR MD pairing website (Vercel + Neon)",
+  "dependencies": { "pg": "^8.13.1" },
+  "engines": { "node": ">=18" }
+}
